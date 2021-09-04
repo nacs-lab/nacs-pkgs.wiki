@@ -10,6 +10,8 @@ These are the packages for archlinux which is what I (Yichao) use daily. This sh
 
 These are the packages for ArchLinux ARM which is what's running on the FPGA's ARM cores. Currently there's only 32bit packages for the Zynq 7 series though aarch64 version may be needed for Zynq Ultrascale+ series (RFSoC or MPSoC).
 
+Different from other versions, these packages are cross-compiled from a ArchLinux host since it's faster to build this way. If github at some point adds native arm builder it might be faster then to build natively.
+
 ## Ubuntu
 
 These are the packages for ubuntu and is the preferred distribution for deployment. We compile the packages for the latest LTS version (currently 18.04 and 20.04).
