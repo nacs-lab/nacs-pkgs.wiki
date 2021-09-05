@@ -6,7 +6,7 @@ This is a general overview of the packages and the build process.
 
 Located in [`arch/`](https://github.com/nacs-lab/nacs-pkgs/tree/master/arch).
 
-These are the packages for archlinux which is what I (Yichao) use daily. This should not be needed for deploying the system but could be useful for local development.
+These are the packages for archlinux which is what I (Yichao) use daily. This should not be needed for deploying the system but could be useful for local development, especially since an ArchLinux system helps with cross compiling packages for the ARM system running ArchLiuxARM.
 
 ## ArchLinuxARM (armv7h)
 
